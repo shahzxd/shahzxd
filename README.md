@@ -10,6 +10,7 @@ Open to junior full stack, AI application and graduate developer roles.
 |---------|------------|-------|
 | [AI Document Q&A Assistant](https://github.com/shahzxd/ai-document-qa-rag) | RAG app that answers questions from uploaded documents and shows the source passages for every answer | Python, FastAPI, ChromaDB, Claude API, React |
 | [AI Support Agent](https://github.com/shahzxd/ai-support-agent) | Agent that triages support tickets with tool calling and drafts replies for human review before sending | Python, Claude API |
+| [T-Shirt eCommerce Platform](https://github.com/shahzxd/tshirt-ecommerce-platform) | Full stack store with search and filtering, JWT auth, role-based access, server-side carts and Stripe payments | React, Node.js, Express, MongoDB |
 
 ## Skills
 
